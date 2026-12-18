@@ -1,0 +1,9 @@
+node_modules/
+dist/
+*.zip
+.env*
+*.log
+.DS_Store
+coverage/
+*.local
+build/

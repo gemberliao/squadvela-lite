@@ -1,0 +1,17 @@
+SquadVela Lite 1.0  |  English + 繁體中文
+
+1. Extract all files to a private folder. Open SquadVela-Lite.html in a current desktop Chrome or Edge browser. No account, installation or internet required.
+2. Try the fictional team, then select Use my team. Settings > Edit team changes your name and logo.
+3. Add members or import a UTF-8 CSV with the header name,number. Use a unique name and optional unique number. Preview before importing.
+4. Add an event. Open Attendance and select a session. Tap a status again to clear it. Excused and unmarked players are excluded from the attendance rate.
+5. After each session use Settings > Back up JSON. Keep backups private. Restore JSON replaces the current workspace after confirmation. CSV is for reports.
+6. Use the same file path and browser profile. Storage for local files varies by browser. Back up before moving, upgrading or clearing browser data. If saving fails, check permissions, space and other open tabs. Avoid private browsing.
+7. Free personal or own-team use only. See LICENSE.txt, PRIVACY.txt and THIRD-PARTY.txt. AI assisted with development, tests and documentation.
+
+1. 請先完整解壓縮至私人資料夾，使用新版電腦版 Chrome 或 Edge 開啟 SquadVela-Lite.html。免安裝、免登入、可離線。
+2. 按右上角「繁中」，先體驗虛構範例，再選「使用我的隊伍」。在「設定」編輯隊名與隊徽。
+3. 新增隊員或匯入 UTF-8 CSV，首列填「姓名,背號」。姓名與選填的背號不可重複，預覽確認再匯入。
+4. 建立活動後到「出缺席」選擇場次。再按相同狀態可清除，請假及未點名不計入出席率。
+5. 每次使用完請到「設定」備份 JSON 並妥善保密。還原前會再次確認，還原會取代目前工作區。CSV 適合報表。
+6. 固定瀏覽器設定檔及路徑。各瀏覽器對本機檔案的儲存方式可能不同，搬移、升級或清除資料前先備份。儲存失敗時檢查權限、空間及其他分頁，避免使用無痕模式。
+7. 僅限個人或自有隊伍免費自用，請參閱授權、隱私及第三方聲明。本軟體開發、測試與文件有 AI 輔助。

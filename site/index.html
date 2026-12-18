@@ -1,0 +1,340 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Free Sports Team Management Software | SquadVela Lite</title>
+    <meta
+      name="description"
+      content="Plan practices, manage a club roster and track attendance with SquadVela Lite. Free for your own team, with local storage, CSV reports and no sign-up."
+    />
+    <link rel="canonical" href="%URL%/" />
+    <link rel="icon" href="%LOGO%" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="SquadVela Lite" />
+    <meta
+      property="og:title"
+      content="SquadVela Lite · Free sports team management software"
+    />
+    <meta
+      property="og:description"
+      content="Bring your roster, schedule and attendance to the court. Use it in your browser or download the offline edition."
+    />
+    <meta property="og:image" content="%URL%/cover.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:url" content="%URL%/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "SoftwareApplication",
+        "name": "SquadVela Lite",
+        "applicationCategory": "SportsApplication",
+        "operatingSystem": "Web",
+        "softwareVersion": "1.0",
+        "inLanguage": ["en", "zh-Hant"],
+        "url": "%URL%/",
+        "screenshot": "%URL%/dashboard.png",
+        "downloadUrl": "%DOWNLOAD%",
+        "license": "%URL%/LICENSE.txt",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+      }
+    </script>
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        font:
+          17px/1.6 "Segoe UI",
+          sans-serif;
+        margin: auto;
+        color: #103431;
+        background: #f6faf7;
+      }
+      header,
+      main,
+      footer {
+        width: min(1160px, 90%);
+        margin: auto;
+      }
+      header,
+      nav,
+      footer,
+      .actions {
+        display: flex;
+        align-items: center;
+        gap: 19px;
+        flex-wrap: wrap;
+      }
+      header,
+      footer {
+        justify-content: space-between;
+        padding: 20px 0;
+      }
+      strong {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        font-size: 22px;
+        letter-spacing: -0.8px;
+      }
+      a {
+        color: #086b55;
+        font-weight: 600;
+        text-underline-offset: 4px;
+      }
+      .btn {
+        background: #086b55;
+        color: white;
+        padding: 12px 19px;
+        border-radius: 11px;
+        text-decoration: none;
+      }
+      .btn:hover {
+        background: #103431;
+      }
+      .hero {
+        display: grid;
+        grid-template-columns: 0.88fr 1.15fr;
+        align-items: center;
+        gap: 4%;
+        padding: 64px 0 86px;
+      }
+      h1,
+      h2,
+      h3 {
+        line-height: 1.09;
+        text-wrap: balance;
+      }
+      h1 {
+        font-size: clamp(41px, 4.6vw, 64px);
+        letter-spacing: -0.05em;
+        margin: 16px 0 23px;
+      }
+      h2 {
+        font-size: clamp(26px, 3.3vw, 42px);
+        letter-spacing: -0.04em;
+      }
+      p {
+        color: #45615d;
+      }
+      small {
+        color: #086b55;
+        letter-spacing: 2px;
+        font-size: 12px;
+        font-weight: bold;
+      }
+      .actions {
+        margin: 28px 0 12px;
+      }
+      figure {
+        margin: 0;
+        position: relative;
+      }
+      figure img {
+        width: 100%;
+        border-radius: 16px;
+        box-shadow: 0 16px 55px #1034311a;
+        border: 1px solid #dae8e3;
+      }
+      figure img + img {
+        position: absolute;
+        width: 28%;
+        bottom: -9%;
+        right: -3%;
+        border: 5px solid #103431;
+        border-radius: 20px;
+      }
+      .features {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 5%;
+        padding: 30px 0 55px;
+        border-top: 1px solid #ccddd5;
+      }
+      .features b {
+        color: #08775e;
+      }
+      section {
+        padding: 24px 0;
+      }
+      .compare {
+        padding: 35px 5%;
+        background: #103431;
+        color: white;
+        border-radius: 22px;
+      }
+      .compare p {
+        color: #d2e4dd;
+        max-width: 700px;
+      }
+      .compare a {
+        display: inline-block;
+        background: #c0f577;
+        color: #103431;
+        margin: 8px 0;
+      }
+      .compare a:hover {
+        background: white;
+      }
+      details {
+        border-top: 1px solid #ccddd5;
+        padding: 17px 0;
+      }
+      summary {
+        cursor: pointer;
+        font-weight: 600;
+      }
+      footer {
+        font-size: 14px;
+        border-top: 1px solid #ccddd5;
+      }
+      footer nav {
+        gap: 12px;
+      }
+      @media (max-width: 860px) {
+        .hero,
+        .features {
+          display: block;
+        }
+        .hero {
+          padding: 24px 0 62px;
+        }
+        figure {
+          margin: 40px 3% 0 0;
+        }
+        .features {
+          padding: 20px 0;
+        }
+        .features article {
+          margin-bottom: 24px;
+        }
+        header nav {
+          font-size: 15px;
+        }
+        .compare h2 {
+          margin-top: 0;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <strong
+        ><img src="%LOGO%" width="42" height="42" alt="" />SquadVela
+        Lite</strong
+      >
+      <nav>
+        <a href="#compare">Lite vs Pro</a><a href="%REPO%">GitHub</a
+        ><a href="./app/" lang="zh-Hant">開啟工具</a>
+      </nav>
+    </header>
+    <main>
+      <section class="hero">
+        <div>
+          <small>ROSTER / CALENDAR / ROLL CALL</small>
+          <h1>Free sports team management software</h1>
+          <p>
+            Know who showed up, when you play next and how attendance is
+            changing. Run your club in one browser, even at a venue with no
+            signal.
+          </p>
+          <div class="actions">
+            <a class="btn" href="./app/">Open free app →</a
+            ><a href="%DOWNLOAD%">Download offline ZIP</a>
+          </div>
+          <p>No account or database required. English and 繁體中文.</p>
+        </div>
+        <figure>
+          <img
+            src="dashboard.png"
+            alt="Sports team management dashboard showing attendance for six training sessions"
+          /><img src="mobile.png" alt="SquadVela Lite on a phone" />
+        </figure>
+      </section>
+      <div class="features">
+        <article>
+          <b>01 / Before practice</b>
+          <h3>Build your roster</h3>
+          <p>
+            Add members or import a CSV. Preview names and jersey numbers,
+            correct duplicates, then add the club logo.
+          </p>
+        </article>
+        <article>
+          <b>02 / On the court</b>
+          <h3>Take attendance</h3>
+          <p>
+            Pick a session from the calendar. Record absences and excused
+            players first, then check everyone else in with one tap.
+          </p>
+        </article>
+        <article>
+          <b>03 / After the session</b>
+          <h3>Review the numbers</h3>
+          <p>
+            Compare individual rates, export attendance for your coach and save
+            a private JSON backup for next week.
+          </p>
+        </article>
+      </div>
+      <section id="compare" class="compare">
+        <h2>When players need their own login</h2>
+        <p>
+          Lite works for one organizer on one device. Pro is a self-hosted
+          sports club management template with member accounts, RSVPs,
+          announcements, dues and expenses. One team license. You set up hosting
+          and Supabase separately.
+        </p>
+        <a class="btn" href="%PRO%" rel="noopener noreferrer">%LABEL%</a>
+      </section>
+      <section>
+        <h2>Getting started</h2>
+        <details open>
+          <summary>How do I start with an empty team?</summary>
+          <p>
+            Explore the fictional roster, then select Use my team. Open Settings
+            to personalize your team. The two workspaces stay separate.
+          </p>
+        </details>
+        <details>
+          <summary>
+            Can I use Lite as a university club management system?
+          </summary>
+          <p>
+            Yes, for your own club’s noncommercial activities. Use it as
+            badminton club management software, schedule weekend football or run
+            a volleyball practice. The organizer keeps the local records.
+          </p>
+        </details>
+        <details>
+          <summary>How do I keep the records?</summary>
+          <p>
+            Use the same browser and device. Save a JSON backup regularly and
+            before moving files or clearing browser data. Records are
+            unencrypted. The hosted app and downloaded file have separate
+            storage.
+          </p>
+        </details>
+        <details>
+          <summary>Can I work offline?</summary>
+          <p>
+            Extract the ZIP and open SquadVela-Lite.html in a desktop browser.
+            For mobile, open the hosted app online first. Offline caching
+            depends on browser support.
+          </p>
+        </details>
+      </section>
+    </main>
+    <footer>
+      © 2026 SquadVela Lite
+      <nav>
+        <a href="PRIVACY.md.txt">Privacy</a><a href="LICENSE.txt">License</a
+        ><a href="THIRD-PARTY.txt">Third parties</a
+        ><a href="%REPO%/blob/main/README.zh-TW.md">繁體中文說明</a>
+      </nav>
+    </footer>
+  </body>
+</html>
