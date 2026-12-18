@@ -2,6 +2,10 @@
 
 # SquadVela Lite · Free Sports Team Management Software
 
+[**Live Demo — open the free app**](https://squadvela-lite.netlify.app/app/) · [Product overview](https://squadvela-lite.netlify.app/)
+
+On mobile, open the live demo and choose **Use my team**. The same app works for everyday use. Keep using the same browser and address. The website and the downloaded file have separate storage.
+
 [**Download the offline ZIP**](https://github.com/gemberliao/squadvela-lite/releases/latest/download/SquadVela-Lite-v1.0.zip) · [Watch the tour](#see-it-in-action) · [繁體中文](README.zh-TW.md)
 
 Run practice from one phone or laptop. Import a roster, plan sessions on a calendar and check players in at the court. SquadVela Lite works without an account, database or API key. Your team records stay in the current browser.

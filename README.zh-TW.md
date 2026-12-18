@@ -2,6 +2,10 @@
 
 # SquadVela Lite 免費運動隊伍管理工具
 
+[**線上體驗與使用**](https://squadvela-lite.netlify.app/app/) · [產品介紹](https://squadvela-lite.netlify.app/)
+
+手機可直接開啟線上版，點「繁中」再選「使用我的隊伍」即可長期使用。請固定使用相同瀏覽器與網址，網站與下載版的資料分開儲存。
+
 [**下載離線 ZIP**](https://github.com/gemberliao/squadvela-lite/releases/latest/download/SquadVela-Lite-v1.0.zip) · [English](README.md)
 
 適合教練、大學社團和業餘球隊。免註冊、免設定資料庫或 API 金鑰。名單與出席紀錄只存在目前的瀏覽器。僅限個人及自有隊伍內部非商業自用，可私下修改，禁止轉售及另行散布。
